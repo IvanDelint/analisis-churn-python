@@ -1,0 +1,13 @@
+cliente_id,meses_antiguedad,pago_mensual,tickets_soporte,tipo_contrato,cancelo
+C001,2,950,4,Mensual,Si
+C002,24,890,0,Anual,No
+C003,1,1100,5,Mensual,Si
+C004,18,750,1,Anual,No
+C005,3,980,3,Mensual,Si
+C006,36,1200,0,Bianual,No
+C007,4,920,4,Mensual,Si
+C008,12,850,1,Anual,No
+C009,2,1050,3,Mensual,Si
+C010,28,910,0,Bianual,No
+C011,5,880,2,Mensual,No
+C012,1,990,4,Mensual,Si
